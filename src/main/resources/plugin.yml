@@ -1,0 +1,14 @@
+name: HwMagicDamage
+version: 0.1.0
+main: net.studiodom.hwmagicdamage.HwMagicDamage
+api-version: '1.21'
+depend: [MythicMobs, MythicLib]
+description: MythicMobs の魔法スキル（element で目印）に MythicLib の magic-damage を乗せる
+commands:
+  hwmagicdamage:
+    description: 設定を読み直す
+    usage: /hwmagicdamage reload
+    permission: hwmagicdamage.admin
+permissions:
+  hwmagicdamage.admin:
+    default: op

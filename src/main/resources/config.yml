@@ -1,0 +1,13 @@
+# MythicMobs の damage{...;tags=HW_MAGIC} で当てたダメージに、唱えたプレイヤーの能力値を % で足す。
+# 例: magic-damage の合計が 85 なら ×1.85。
+# mmodamage は MythicLib 1.7.1-SNAPSHOT と MythicMobs 5.13 の組み合わせで NoSuchMethodError になるため、その代わり。
+# 目印の tag（独自の element は MythicMobs 有料版専用なので tags を使う）
+tags:
+  - HW_MAGIC
+# 足す能力値（MythicLib の stat 名）
+stats:
+  - MAGIC_DAMAGE
+# 増やす割合の上限（%）。0 以下で上限なし
+max-bonus-percent: 0
+# true でダメージを書き換えるたびにログへ出す
+debug: false
